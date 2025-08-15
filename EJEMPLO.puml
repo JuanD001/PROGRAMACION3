@@ -1,0 +1,11 @@
+@startuml
+annotation java.lang.SuppressWarnings
+class ejerciciocalculadora.CalculadoraBrain
+class ejerciciocalculadora.Consola
+class ejerciciocalculadora.Gui
+class java.util.Scanner
+class javax.swing.JFrame
+ejerciciocalculadora.Consola ..> java.util.Scanner
+ejerciciocalculadora.Gui ..> java.lang.SuppressWarnings
+ejerciciocalculadora.Gui --|> javax.swing.JFrame
+@enduml
